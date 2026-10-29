@@ -23,6 +23,7 @@
     "http-server": "^14.1.1"
   },
   "dependencies": {
+    "@github/copilot-sdk": "^1.0.28",
     "dompurify": "3.4.16",
     "sql.js": "1.14.2"
   }
